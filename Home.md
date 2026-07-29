@@ -23,13 +23,6 @@
 | [관리](manage) | 다중 체크, 글댓비, 갱차 조회, Ctrl 삭제, GIF 제어 |
 | [데이터 관리](data) | 클라우드 백업/복원, JSON 내보내기/가져오기 |
 
-## 기술 스택
-
-- **WXT** — 브라우저 확장 프레임워크
-- **Vue 3** — UI (Composition API)
-- **TypeScript** — 전체 타입 안전성
-- **SCSS** — 스타일링
-
 ## 바로가기
 
 - [버그 제보 / 문의](https://github.com/green1052/DCRefresher-Reborn/issues)
