@@ -1,6 +1,6 @@
 # DCRefresher Reborn
 
-디시인사이드 개선 확장 프로그램 v6
+디시인사이드 개선 확장 프로그램
 
 [Chrome 웹 스토어](https://chrome.google.com/webstore/detail/dcrefresher-reborn/pmfifcbendahnkeojgpfppklgioemgon) | [Firefox Add-ons](https://addons.mozilla.org/ko/firefox/addon/dcrefresher-reborn) | [GitHub](https://github.com/green1052/DCRefresher-Reborn)
 
