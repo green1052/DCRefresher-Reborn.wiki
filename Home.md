@@ -1,27 +1,36 @@
 # DCRefresher Reborn
 
-디시인사이드 개선 확장 프로그램 v5.1.4
+디시인사이드 개선 확장 프로그램 v6
 
-[Chrome 웹 스토어](https://chrome.google.com/webstore/detail/dcrefresher-reborn/pmfifcbendahnkeojgpfppklgioemgon) | [Firefox Add-ons](https://addons.mozilla.org/ko/firefox/addon/dcrefresher-reborn) | [홈페이지](https://dcrefresher.green1052.com)
+[Chrome 웹 스토어](https://chrome.google.com/webstore/detail/dcrefresher-reborn/pmfifcbendahnkeojgpfppklgioemgon) | [Firefox Add-ons](https://addons.mozilla.org/ko/firefox/addon/dcrefresher-reborn) | [GitHub](https://github.com/green1052/DCRefresher-Reborn)
 
 ---
 
 ## 모듈
 
+확장 아이콘을 눌러 여는 설정 창의 **설정** 탭에서 모듈마다 켜고 끄고 세부 설정을 바꿀 수 있습니다.
+
 | 모듈 | 설명 |
 |------|------|
-| [컨텐츠 차단](block) | 닉네임/ID/IP/제목/본문/댓글/디시콘/탭 차단, 정규식 지원 |
-| [미리보기](preview) | 글/댓글 미리보기 프레임, 툴팁, 댓글 작성, 관리자 패널 |
-| [글 목록 새로고침](refresh) | 자동 새로고침, 인페이지 페이지네이션 |
-| [유저 정보](userinfo) | UID, IP ISP 정보, 메모 표시 |
-| [메모 시스템](memo) | 유저별 색상 메모, 갤러리별 관리 |
-| [레이아웃 수정](layout) | 컴팩트 모드, 사이드바/공지/NFT 숨기기 |
-| [폰트 교체](fonts) | 페이지 폰트, 본문 크기 변경 |
-| [스텔스 모드](stealth) | 모든 이미지 숨기기 |
-| [이미지 검색](imagesearch) | 우클릭 → SauceNao 역검색 |
-| [글쓰기](write) | 제목 제한 우회, 머리말/꼬리말, 이탈 방지 |
-| [관리](manage) | 다중 체크, 글댓비, 갱차 조회, Ctrl 삭제, GIF 제어 |
-| [데이터 관리](data) | 클라우드 백업/복원, JSON 내보내기/가져오기 |
+| [컨텐츠 차단](block) | 닉네임·아이디·IP·제목·내용·댓글·디시콘·말머리 차단 |
+| [미리보기](preview) | 글 목록에서 게시글과 댓글을 창으로 미리보기, 댓글 작성·관리 |
+| [글 목록 새로고침](refresh) | 글 목록 자동 새로고침, 페이지 이동 |
+| [유저 정보](userinfo) | 아이디·IP 정보·메모·글댓비·갱차 배지, 우클릭 유저 정보 |
+| [레이아웃 수정](layout) | 컴팩트 모드, 불필요한 영역 숨기기 |
+| [폰트 교체](fonts) | 폰트와 본문 크기 변경 |
+| [스텔스 모드](stealth) | 페이지의 이미지 숨기기 |
+| [이미지 검색](imagesearch) | 이미지 역검색 |
+| [관리](manage) | 갤러리 관리 도구 |
+
+## 기능
+
+| 기능 | 설명 |
+|------|------|
+| [메모](memo) | 유저별 메모와 색 |
+| [단축키](shortcuts) | 단축키 목록과 바꾸는 방법 |
+| [데이터 관리](data) | 클라우드 백업, 내보내기·가져오기, 초기화 |
+| [IP·갱차 DB](database) | IP 정보와 갱신 차단 데이터가 만들어지는 과정 |
+| [개발자 탭](devtools) | 저장된 설정 보기 등 개발용 도구 |
 
 ## 바로가기
 
