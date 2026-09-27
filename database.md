@@ -40,7 +40,7 @@ IP 정보는 공개 IP 데이터로 추정한 값이라 실제 통신사·기관
 
 ## 갱신 주기와 배포
 
-- GitHub Actions `DB` 워크플로(`.github/workflows/db.yml`)가 **매주 수요일·토요일 06:00 UTC(한국 시간 15:00)** 에 IP 데이터를 새로 만듭니다. 수동으로 실행할 수도 있습니다.
+- GitHub Actions `DB` 워크플로(`.github/workflows/db.yml`)가 **매주 수요일·토요일 06:00 UTC(한국 시간 15:00)** 와 새 버전을 릴리즈할 때 IP 데이터를 새로 만듭니다. 수동으로 실행할 수도 있습니다.
 - 결과는 저장소의 [`data` 브랜치](https://github.com/green1052/DCRefresher-Reborn/tree/data)에 올라갑니다. 확장은 여기서 세 파일을 받습니다.
   - `version` — 만든 날짜 (예: `2026-09-25`)
   - `ip.json` — IP 대역 정보
