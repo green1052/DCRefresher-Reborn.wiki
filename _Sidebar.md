@@ -23,4 +23,3 @@
 - [단축키](shortcuts)
 - [데이터 관리](data)
 - [IP·갱차 DB](database)
-- [개발자 탭](devtools)
