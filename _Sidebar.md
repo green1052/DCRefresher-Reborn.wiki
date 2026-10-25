@@ -31,4 +31,3 @@
 
 - [단축키](shortcuts)
 - [데이터 관리](data)
-- [요청 제한](requests)
