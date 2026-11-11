@@ -19,7 +19,7 @@ IP 정보는 공개 IP 데이터로 추정한 값이라 실제 통신사·기관
 
 ## 갱신
 
-- 데이터 출처: IP 정보는 MaxMind GeoLite2(국가·기관), KISA 국내 AS 번호 목록(한국 기관 한글 이름), [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn)(VPN)으로 만들고, 갱차 목록은 개발자가 직접 관리합니다.
+- 데이터 출처: IP 정보는 MaxMind GeoLite2(국가·기관), KISA 국내 AS 번호 목록(한국 기관 한글 이름), [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn)(VPN)으로 만들고, 갱차 목록은 [DC Mod Tools](https://dcmodtools.pages.dev)에서 가져옵니다.
 - IP 데이터는 매주 수요일·토요일 한국 시간 15:00쯤 새로 만듭니다.
 - 확장은 설치·업데이트할 때 한 번 받고, 이후에는 하루에 한 번 확인해 마지막 갱신이 7일보다 오래됐으면 다시 받습니다.
 - 바로 받으려면 옵션 페이지 **데이터** 탭의 `IP/밴 데이터베이스` 항목에서 `지금 갱신`을 누르세요. 이 항목에는 받아 둔 버전과 마지막 확인 시각도 나옵니다.
