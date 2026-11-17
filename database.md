@@ -13,7 +13,7 @@
 
 - 출처: MaxMind GeoLite2, KISA 국내 AS 목록, [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn), 갱차는 [DC-Modtools](https://dcmodtools.pages.dev)
 - IP 데이터는 수요일/토요일 15:00(한국) 갱신. 확장은 설치/업데이트 시 1회, 이후 매일 확인해 7일 경과 시 재다운로드
-- 즉시 갱신: 옵션 **데이터** 탭 `지금 갱신`
+- 즉시 갱신: 옵션 **데이터** 탭 `갱신`
 
 ## 설정
 
